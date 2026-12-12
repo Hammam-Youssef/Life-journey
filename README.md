@@ -1,6 +1,6 @@
 # Life Journey Map
 
-Enter your birth year, birthplace and every place you have lived, in order, and watch your journey drawn on a real world map. Export it as an image (color / black & white, with or without map, names, numbers) with the total distance in km. Arabic and English UI.
+Enter your birth year, birthplace and every place you have lived, in order, and watch your journey drawn on a real world map. Export it as an image or a vertical (9:16) video, in color or black & white, with or without map, names and numbers, with the total distance in km. Arabic and English UI.
 
 Single static file: `index.html` (no build step). Open it in a browser or host it on GitHub Pages.
 
@@ -13,5 +13,5 @@ Open `index.html` in a browser (needs internet for d3 and topojson from cdnjs).
 - Cities: `all-the-cities` (MIT), derived from GeoNames data (CC BY 4.0, attribution required: https://www.geonames.org).
 
 ## Notes
-- Image saving uses the claude.ai downloads capability when available; elsewhere it opens the image so it can be saved by long-press / right-click.
+- Saving uses the claude.ai downloads capability when available; elsewhere it uses the share sheet or opens the image/video so it can be saved.
 - No license file is included on purpose (all rights reserved) until you decide how to license the project.
